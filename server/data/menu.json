@@ -1,0 +1,47 @@
+{
+  "categories": [
+    {
+      "id": "specials",
+      "title": "Spezialitäten",
+      "items": [
+        {
+          "name": "Roasters Signature",
+          "price": "4,50 €",
+          "description": "Hausmischung, doppelter Shot, Hafermilch optional."
+        },
+        {
+          "name": "Flat White",
+          "price": "4,20 €",
+          "description": "Microfoam, sanfte Röstaromen aus Berlin."
+        }
+      ]
+    },
+    {
+      "id": "karte",
+      "title": "Getränkekarte",
+      "subcategories": [
+        {
+          "name": "Espresso",
+          "items": [
+            { "name": "Espresso", "price": "2,40 €", "description": "Kurz, intensiv, täglich frisch geröstet." },
+            { "name": "Doppio", "price": "3,20 €", "description": "Zwei Shots, kräftig und ausgewogen." }
+          ]
+        },
+        {
+          "name": "Filter & Kalt",
+          "items": [
+            { "name": "Filterkaffee", "price": "3,80 €", "description": "Wechselnde Single Origin, handgegossen." },
+            { "name": "Cold Brew", "price": "4,50 €", "description": "18 Stunden gezogen, mild und süßlich." }
+          ]
+        },
+        {
+          "name": "Gebäck",
+          "items": [
+            { "name": "Buttercroissant", "price": "3,20 €", "description": "Täglich frisch aus der Berliner Bäckerei." },
+            { "name": "Bananenbrot", "price": "3,80 €", "description": "Hausgemacht, vegan möglich." }
+          ]
+        }
+      ]
+    }
+  ]
+}
